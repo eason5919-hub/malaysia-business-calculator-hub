@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eason5919-hub.github.io/malaysia-business-calculator-hub/sitemap.xml
