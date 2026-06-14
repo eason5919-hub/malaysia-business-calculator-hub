@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SST Calculator Malaysia | Add Sales and Service Tax</title>
+  <meta name="description" content="Calculate SST amount and total amount after SST from an amount before SST and SST percentage.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html">Malaysia Business Calculator Hub</a><nav class="desktop-nav"><a href="index.html">Home</a><a href="profit-margin.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+  <main class="page calculator-page">
+    <h1>SST Calculator</h1><p class="intro">Calculate SST amount and the total price after adding SST to an amount before tax.</p><div class="ad-box">Ad Space</div>
+    <section class="calculator-card" data-calculator="sst">
+      <label>Amount before SST (RM)<input type="number" inputmode="decimal" id="beforeSst" placeholder="0.00"></label>
+      <label>SST %<input type="number" inputmode="decimal" id="sstPercent" placeholder="0"></label>
+      <button class="primary-btn" type="button" data-action="calculate">Calculate</button><button class="secondary-btn" type="button" data-action="clear">Clear</button>
+      <p class="error-message" aria-live="polite"></p><div class="results" aria-live="polite"></div>
+    </section>
+    <section class="section"><h2>How to use</h2><p>Enter the amount before SST and the SST percentage. The calculator shows the tax amount and total after SST.</p></section>
+    <section class="section"><h2>FAQ</h2><details><summary>What SST rate should I enter?</summary><p>Enter the rate that applies to your product or service. Rates can differ by category.</p></details><details><summary>Does this file tax returns?</summary><p>No. It only calculates an estimated SST amount.</p></details><details><summary>Can I use this for invoices?</summary><p>Yes, it can help check invoice totals, but official invoices should follow current regulations.</p></details></section>
+    <div class="ad-box">Ad Space</div><section class="section"><h2>More calculators</h2><div class="link-list"></div></section>
+  </main>
+  <nav class="bottom-nav"><a href="index.html">Home</a><a href="profit-margin.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <footer class="site-footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>&copy; 2026 Malaysia Business Calculator Hub</span></footer><script src="script.js"></script>
+</body>
+</html>

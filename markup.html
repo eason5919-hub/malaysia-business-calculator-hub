@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markup Calculator Malaysia | Selling Price and Profit</title>
+  <meta name="description" content="Free markup calculator for Malaysian sellers. Calculate selling price and profit from cost price and markup percentage.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html">Malaysia Business Calculator Hub</a><nav class="desktop-nav"><a href="index.html">Home</a><a href="profit-margin.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+  <main class="page calculator-page">
+    <h1>Markup Calculator</h1>
+    <p class="intro">Calculate your selling price and profit by entering your product cost and desired markup percentage.</p>
+    <div class="ad-box">Ad Space</div>
+    <section class="calculator-card" data-calculator="markup">
+      <label>Cost price (RM)<input type="number" inputmode="decimal" id="markupCost" placeholder="0.00"></label>
+      <label>Markup %<input type="number" inputmode="decimal" id="markupPercent" placeholder="0"></label>
+      <button class="primary-btn" type="button" data-action="calculate">Calculate</button>
+      <button class="secondary-btn" type="button" data-action="clear">Clear</button>
+      <p class="error-message" aria-live="polite"></p><div class="results" aria-live="polite"></div>
+    </section>
+    <section class="section"><h2>How to use</h2><p>Enter your cost price and markup percentage. The calculator will show your suggested selling price and profit.</p></section>
+    <section class="section"><h2>FAQ</h2><details><summary>Is markup the same as margin?</summary><p>No. Markup is based on cost, while margin is based on selling price.</p></details><details><summary>Can markup be more than 100%?</summary><p>Yes. A 100% markup means your selling price is double your cost.</p></details><details><summary>Does this include fees or tax?</summary><p>No. Add platform fees, SST or shipping costs separately if they apply.</p></details></section>
+    <div class="ad-box">Ad Space</div><section class="section"><h2>More calculators</h2><div class="link-list"></div></section>
+  </main>
+  <nav class="bottom-nav"><a href="index.html">Home</a><a href="profit-margin.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <footer class="site-footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>&copy; 2026 Malaysia Business Calculator Hub</span></footer><script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Loan Calculator Malaysia | Hire Purchase Estimate</title>
+  <meta name="description" content="Estimate Malaysia car loan amount, monthly repayment, total repayment and total interest from car price, down payment, rate and period.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html">Malaysia Business Calculator Hub</a><nav class="desktop-nav"><a href="index.html">Home</a><a href="profit-margin.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+  <main class="page calculator-page">
+    <h1>Car Loan Calculator</h1><p class="intro">Estimate your car loan amount, monthly repayment, total repayment and total interest using a simple flat-rate method.</p><div class="ad-box">Ad Space</div>
+    <section class="calculator-card" data-calculator="car-loan">
+      <label>Car price (RM)<input type="number" inputmode="decimal" id="carPrice" placeholder="0.00"></label>
+      <label>Down payment (RM)<input type="number" inputmode="decimal" id="downPayment" placeholder="0.00"></label>
+      <label>Interest rate per year %<input type="number" inputmode="decimal" id="carRate" placeholder="0"></label>
+      <label>Loan period in years<input type="number" inputmode="decimal" id="carYears" placeholder="0"></label>
+      <button class="primary-btn" type="button" data-action="calculate">Calculate</button><button class="secondary-btn" type="button" data-action="clear">Clear</button>
+      <p class="error-message" aria-live="polite"></p><div class="results" aria-live="polite"></div>
+    </section>
+    <section class="section"><h2>How to use</h2><p>Enter car price, down payment, annual interest rate and loan period. The tool estimates repayments using flat interest.</p></section>
+    <section class="section"><h2>FAQ</h2><details><summary>Is this for Malaysia car loans?</summary><p>It uses a common flat-rate estimate often used for car loan planning in Malaysia.</p></details><details><summary>Can down payment be higher than car price?</summary><p>No. The calculator will show an error for that case.</p></details><details><summary>Does this include insurance or road tax?</summary><p>No. It only estimates the loan repayment and interest.</p></details></section>
+    <div class="ad-box">Ad Space</div><section class="section"><h2>More calculators</h2><div class="link-list"></div></section>
+  </main>
+  <nav class="bottom-nav"><a href="index.html">Home</a><a href="profit-margin.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <footer class="site-footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>&copy; 2026 Malaysia Business Calculator Hub</span></footer><script src="script.js"></script>
+</body>
+</html>

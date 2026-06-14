@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rental Yield Calculator Malaysia | Gross and Net Yield</title>
+  <meta name="description" content="Calculate net yearly rental, gross rental yield and net rental yield for Malaysian property investment estimates.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html">Malaysia Business Calculator Hub</a><nav class="desktop-nav"><a href="index.html">Home</a><a href="profit-margin.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+  <main class="page calculator-page">
+    <h1>Rental Yield Calculator</h1><p class="intro">Estimate gross and net rental yield after monthly maintenance and other yearly costs.</p><div class="ad-box">Ad Space</div>
+    <section class="calculator-card" data-calculator="rental-yield">
+      <label>Property price (RM)<input type="number" inputmode="decimal" id="propertyPrice" placeholder="0.00"></label>
+      <label>Monthly rental (RM)<input type="number" inputmode="decimal" id="monthlyRental" placeholder="0.00"></label>
+      <label>Monthly maintenance (RM)<input type="number" inputmode="decimal" id="monthlyMaintenance" placeholder="0.00"></label>
+      <label>Yearly other cost (RM)<input type="number" inputmode="decimal" id="yearlyOtherCost" placeholder="0.00"></label>
+      <button class="primary-btn" type="button" data-action="calculate">Calculate</button><button class="secondary-btn" type="button" data-action="clear">Clear</button>
+      <p class="error-message" aria-live="polite"></p><div class="results" aria-live="polite"></div>
+    </section>
+    <section class="section"><h2>How to use</h2><p>Enter property price, monthly rental, monthly maintenance and yearly costs. The calculator shows net rental income and yields.</p></section>
+    <section class="section"><h2>FAQ</h2><details><summary>What is gross rental yield?</summary><p>Gross yield is yearly rental divided by property price, before costs.</p></details><details><summary>What is net rental yield?</summary><p>Net yield is rental after costs divided by property price.</p></details><details><summary>Does this include loan instalments?</summary><p>No. It focuses on rental yield before financing costs.</p></details></section>
+    <div class="ad-box">Ad Space</div><section class="section"><h2>More calculators</h2><div class="link-list"></div></section>
+  </main>
+  <nav class="bottom-nav"><a href="index.html">Home</a><a href="profit-margin.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <footer class="site-footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>&copy; 2026 Malaysia Business Calculator Hub</span></footer><script src="script.js"></script>
+</body>
+</html>

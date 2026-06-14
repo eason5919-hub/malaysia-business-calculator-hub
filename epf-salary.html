@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EPF Salary Calculator Malaysia | Employee and Employer EPF</title>
+  <meta name="description" content="Estimate Malaysian employee EPF, employer EPF, take-home salary and employer salary cost from basic salary.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html">Malaysia Business Calculator Hub</a><nav class="desktop-nav"><a href="index.html">Home</a><a href="profit-margin.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+  <main class="page calculator-page">
+    <h1>EPF Salary Calculator</h1><p class="intro">Estimate employee EPF deduction, employer EPF contribution, take-home salary and employer salary cost.</p><div class="ad-box">Ad Space</div>
+    <section class="calculator-card" data-calculator="epf-salary">
+      <label>Basic salary (RM)<input type="number" inputmode="decimal" id="basicSalary" placeholder="0.00"></label>
+      <label>Employee EPF %<input type="number" inputmode="decimal" id="employeeEpf" value="11"></label>
+      <label>Employer EPF %<input type="number" inputmode="decimal" id="employerEpf" value="13"></label>
+      <button class="primary-btn" type="button" data-action="calculate">Calculate</button><button class="secondary-btn" type="button" data-action="clear">Clear</button>
+      <p class="error-message" aria-live="polite"></p><div class="results" aria-live="polite"></div>
+    </section>
+    <section class="section"><h2>How to use</h2><p>Enter the basic salary and EPF percentages. Change the percentages if your situation uses a different rate.</p></section>
+    <section class="section"><h2>FAQ</h2><details><summary>Is this the official EPF calculation?</summary><p>No. It is a simplified estimate based on percentages entered by the user.</p></details><details><summary>Does this include SOCSO, EIS or tax?</summary><p>No. It only estimates EPF amounts and basic take-home salary after employee EPF.</p></details><details><summary>Can employers use this for budgeting?</summary><p>Yes, it can help estimate salary cost, but payroll should be verified with official rules.</p></details></section>
+    <div class="ad-box">Ad Space</div><section class="section"><h2>More calculators</h2><div class="link-list"></div></section>
+  </main>
+  <nav class="bottom-nav"><a href="index.html">Home</a><a href="profit-margin.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <footer class="site-footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>&copy; 2026 Malaysia Business Calculator Hub</span></footer><script src="script.js"></script>
+</body>
+</html>

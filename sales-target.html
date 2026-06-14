@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales Target Calculator Malaysia | Units Needed for Profit</title>
+  <meta name="description" content="Calculate how many units you need to sell to reach a target profit based on profit per unit.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html">Malaysia Business Calculator Hub</a><nav class="desktop-nav"><a href="index.html">Home</a><a href="profit-margin.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+  <main class="page calculator-page">
+    <h1>Sales Target Calculator</h1><p class="intro">Estimate the number of units you need to sell to reach your target profit.</p><div class="ad-box">Ad Space</div>
+    <section class="calculator-card" data-calculator="sales-target">
+      <label>Target profit (RM)<input type="number" inputmode="decimal" id="targetProfit" placeholder="0.00"></label>
+      <label>Profit per unit (RM)<input type="number" inputmode="decimal" id="profitPerUnit" placeholder="0.00"></label>
+      <button class="primary-btn" type="button" data-action="calculate">Calculate</button><button class="secondary-btn" type="button" data-action="clear">Clear</button>
+      <p class="error-message" aria-live="polite"></p><div class="results" aria-live="polite"></div>
+    </section>
+    <section class="section"><h2>How to use</h2><p>Enter your target profit and profit per unit. The calculator rounds up the units needed to hit your target.</p></section>
+    <section class="section"><h2>FAQ</h2><details><summary>Why are units rounded up?</summary><p>You usually cannot sell part of a unit, so the calculator rounds up to the next whole unit.</p></details><details><summary>Should profit per unit include fees?</summary><p>For better estimates, include platform fees, packaging and other unit-level costs.</p></details><details><summary>Can I use this for services?</summary><p>Yes, if each service package has a clear profit amount.</p></details></section>
+    <div class="ad-box">Ad Space</div><section class="section"><h2>More calculators</h2><div class="link-list"></div></section>
+  </main>
+  <nav class="bottom-nav"><a href="index.html">Home</a><a href="profit-margin.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <footer class="site-footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>&copy; 2026 Malaysia Business Calculator Hub</span></footer><script src="script.js"></script>
+</body>
+</html>

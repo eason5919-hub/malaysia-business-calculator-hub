@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly Loan Calculator Malaysia | Repayment and Interest</title>
+  <meta name="description" content="Estimate monthly loan repayment, total repayment and total interest for a loan amount, annual interest rate and loan period.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html">Malaysia Business Calculator Hub</a><nav class="desktop-nav"><a href="index.html">Home</a><a href="profit-margin.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+  <main class="page calculator-page">
+    <h1>Monthly Loan Calculator</h1><p class="intro">Estimate your monthly repayment, total repayment and total interest for a fixed monthly loan.</p><div class="ad-box">Ad Space</div>
+    <section class="calculator-card" data-calculator="loan">
+      <label>Loan amount (RM)<input type="number" inputmode="decimal" id="loanAmount" placeholder="0.00"></label>
+      <label>Interest rate per year %<input type="number" inputmode="decimal" id="loanRate" placeholder="0"></label>
+      <label>Loan period in years<input type="number" inputmode="decimal" id="loanYears" placeholder="0"></label>
+      <button class="primary-btn" type="button" data-action="calculate">Calculate</button><button class="secondary-btn" type="button" data-action="clear">Clear</button>
+      <p class="error-message" aria-live="polite"></p><div class="results" aria-live="polite"></div>
+    </section>
+    <section class="section"><h2>How to use</h2><p>Enter loan amount, annual interest rate and loan period. The calculator estimates monthly instalment using a reducing-balance formula.</p></section>
+    <section class="section"><h2>FAQ</h2><details><summary>Is this exact for all banks?</summary><p>No. Banks may use different fees, compounding methods and approval terms.</p></details><details><summary>Can interest rate be zero?</summary><p>Yes. If the rate is zero, repayment is loan amount divided by total months.</p></details><details><summary>Does this include processing fees?</summary><p>No. Add bank fees separately if they apply.</p></details></section>
+    <div class="ad-box">Ad Space</div><section class="section"><h2>More calculators</h2><div class="link-list"></div></section>
+  </main>
+  <nav class="bottom-nav"><a href="index.html">Home</a><a href="profit-margin.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <footer class="site-footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>&copy; 2026 Malaysia Business Calculator Hub</span></footer><script src="script.js"></script>
+</body>
+</html>

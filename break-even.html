@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Break-Even Calculator Malaysia | Units and Sales Amount</title>
+  <meta name="description" content="Calculate break-even units and break-even sales amount from fixed cost, selling price per unit and cost per unit.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html">Malaysia Business Calculator Hub</a><nav class="desktop-nav"><a href="index.html">Home</a><a href="profit-margin.html">Calculators</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header>
+  <main class="page calculator-page">
+    <h1>Break-Even Calculator</h1><p class="intro">Find out how many units you need to sell to cover your fixed and variable costs.</p><div class="ad-box">Ad Space</div>
+    <section class="calculator-card" data-calculator="break-even">
+      <label>Fixed cost (RM)<input type="number" inputmode="decimal" id="fixedCost" placeholder="0.00"></label>
+      <label>Selling price per unit (RM)<input type="number" inputmode="decimal" id="unitSellingPrice" placeholder="0.00"></label>
+      <label>Cost per unit (RM)<input type="number" inputmode="decimal" id="unitCost" placeholder="0.00"></label>
+      <button class="primary-btn" type="button" data-action="calculate">Calculate</button><button class="secondary-btn" type="button" data-action="clear">Clear</button>
+      <p class="error-message" aria-live="polite"></p><div class="results" aria-live="polite"></div>
+    </section>
+    <section class="section"><h2>How to use</h2><p>Enter fixed cost, selling price per unit and cost per unit. The tool calculates units and sales needed to break even.</p></section>
+    <section class="section"><h2>FAQ</h2><details><summary>What is fixed cost?</summary><p>Fixed cost is an expense that does not change directly with each unit sold, such as rent or software subscriptions.</p></details><details><summary>What if selling price is lower than cost?</summary><p>The calculator will show an error because each sale would not contribute toward fixed costs.</p></details><details><summary>Is this exact accounting advice?</summary><p>No. It is a planning estimate and should be checked against your real accounts.</p></details></section>
+    <div class="ad-box">Ad Space</div><section class="section"><h2>More calculators</h2><div class="link-list"></div></section>
+  </main>
+  <nav class="bottom-nav"><a href="index.html">Home</a><a href="profit-margin.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <footer class="site-footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>&copy; 2026 Malaysia Business Calculator Hub</span></footer><script src="script.js"></script>
+</body>
+</html>
